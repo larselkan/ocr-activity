@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/termscandition"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@color/background_color"
+    >
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="0dp"
+        android:maxWidth="340dp"
+        android:minWidth="300dp"
+        android:layout_height="match_parent"
+        android:minHeight="640dp"
+        android:maxHeight="740dp"
+        android:layout_margin="20dp"
+        android:layout_marginHorizontal="10dp"
+        app:cardCornerRadius="25dp"
+        app:strokeColor="#064789"
+        app:strokeWidth="2dp"
+        app:cardBackgroundColor="@color/background_color"
+        android:outlineProvider="background"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        >
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_margin="10dp"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                >
+
+                <TextView
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:autoSizeMaxTextSize="40sp"
+                    android:autoSizeMinTextSize="10sp"
+                    android:autoSizeStepGranularity="2sp"
+                    android:autoSizeTextType="uniform"
+                    android:maxWidth="340dp"
+                    android:minWidth="300dp"
+                    android:text="Terms &amp; Condition"
+                    android:textColor="#064789"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/back"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="X"
+                    android:background="@android:color/transparent"
+                    android:textColor="#437AA1"
+                    android:textSize="15dp"
+                    android:gravity="end"
+                    android:layout_marginHorizontal="0dp"/>
+            </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginHorizontal="10dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="10dp"
+                    android:text="1. Overview"
+                    android:textColor="#064789"
+                    android:textStyle="bold"
+                    android:layout_gravity="start"
+                    android:autoSizeMaxTextSize="30dp"
+                    android:autoSizeMinTextSize="15dp"
+                    android:autoSizeStepGranularity="2sp"
+                    android:autoSizeTextType="uniform"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:justificationMode="inter_word"
+                    android:text="Ang MDT System (Management of  Driver and Traffic system) ay isang application na dinisenyo upang tulungan ang awtoridad sa  pag-manage ng impormasyon ng mga sasakyan, driver, at traffic violation records. Sa pamamagitan ng system na ito, maaaring mag-create, mag-view, at mag-update ng traffic violation tickets at iba pang kaugnay na records."
+
+                    android:paddingVertical="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:text="2. Pangongolekta ng Impormasyon"
+                    android:textStyle="bold"
+                    android:textColor="#064789"
+                    android:paddingVertical="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nangongolekta ang MDT System ng personal at non-personal na impormasyon na kinakailangan upang magbigay ng serbisyo — kasama dito ang pangalan, address, license number, vehicle information, at mga detalye ng violation. Inaalagaan namin ang datos na ito at ginagamit lamang ayon sa layunin ng operasyon ng system."
+                    android:justificationMode="inter_word"
+                    android:paddingVertical="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:text="3. Paggamit ng Impormasyon"
+                    android:textStyle="bold"
+                    android:textColor="#064789"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ang mga nakolektang impormasyon ay gagamitin para sa:
+                    \n(a) pagproseso at pag-iissue ng ticket;
+                    \n(b) record-keeping at reporting;
+                    \n(c) pagpapatupad ng batas at koordinasyon
+                     sa ibang ahensya kung kinakailangan; at
+                    \n(d) analytics para sa pagpapabuti ng serbisyo."
+                    android:justificationMode="inter_word"
+                    android:paddingVertical="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:text="4. System Access"
+                    android:textStyle="bold"
+                    android:textColor="#064789"
+                    android:paddingVertical="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Bilang gumagamit, sumasang-ayon ka na:
+                    \n(a) ibibigay lamang ang totoo at tumpak na
+                    impormasyon; \n(b) hindi gagamitin ang account para sa ilegal na gawain; at "
+                    android:justificationMode="inter_word"
+                    android:paddingVertical="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:text="5. Limitasyon ng Pananagutan"
+                    android:textStyle="bold"
+                    android:textColor="#064789"
+                    android:paddingVertical="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Bagaman nagsisikap ang MDT System na maprotektahan ang data, hindi ito mananagot sa di-inaasahang pangyayari na magreresulta sa pagkawala o hindi awtorisadong pag-access ng impormasyon, maliban kung may malubhang kapabayaan mula sa pamamahala ng system."
+                    android:justificationMode="inter_word"
+                    android:paddingVertical="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:text="6. Pagbabago sa Terms"
+                    android:textStyle="bold"
+                    android:textColor="#064789"
+                    android:paddingVertical="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ang terms na ito ay maaaring i-update paminsan-minsan. Ang patuloy na paggamit ng system ay nangangahulugang pumapayag ka sa mga pagbabago. Susubukan naming ipaalam ang malalaking pagbabago sa pamamagitan ng notification o email."
+                    android:justificationMode="inter_word"
+                    android:paddingVertical="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:text="7. Contact"
+                    android:textStyle="bold"
+                    android:textColor="#064789"
+                    android:paddingVertical="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Para sa tanong tungkol sa Terms, makipag-ugnayan sa system administrator o support team ng MDT System."
+                    android:justificationMode="inter_word"
+                    android:paddingVertical="10dp"/>
+            </LinearLayout>
+</ScrollView>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

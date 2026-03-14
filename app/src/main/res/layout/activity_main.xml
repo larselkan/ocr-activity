@@ -125,7 +125,7 @@
 
     <TextView
         android:layout_width="358dp"
-        android:layout_height="280dp"
+        android:layout_height="75dp"
         android:layout_marginLeft="25dp"
         android:id="@+id/resultText"
         android:text=""

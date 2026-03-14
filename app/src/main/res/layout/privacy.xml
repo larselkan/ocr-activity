@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/privacy"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@color/background_color"
+    >
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="0dp"
+        android:maxWidth="340dp"
+        android:minWidth="300dp"
+        android:layout_height="match_parent"
+        android:minHeight="640dp"
+        android:maxHeight="740dp"
+        android:layout_margin="20dp"
+        android:layout_marginHorizontal="10dp"
+        app:cardCornerRadius="25dp"
+        app:strokeColor="#064789"
+        app:strokeWidth="2dp"
+        app:cardBackgroundColor="@color/background_color"
+        android:outlineProvider="background"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        >
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_margin="10dp"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                >
+
+                <TextView
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:autoSizeMaxTextSize="40sp"
+                    android:autoSizeMinTextSize="10sp"
+                    android:autoSizeStepGranularity="2sp"
+                    android:autoSizeTextType="uniform"
+                    android:maxWidth="340dp"
+                    android:minWidth="300dp"
+                    android:text="Privacy"
+                    android:textColor="#064789"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/back"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="X"
+                    android:background="@android:color/transparent"
+                    android:textColor="#437AA1"
+                    android:textSize="15dp"
+                    android:gravity="end"
+                    android:layout_marginHorizontal="0dp"/>
+            </LinearLayout>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_marginHorizontal="10dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="10dp"
+                        android:text="1. Purpose"
+                        android:textColor="#064789"
+                        android:textStyle="bold"
+                        android:layout_gravity="start"
+                        android:autoSizeMaxTextSize="30dp"
+                        android:autoSizeMinTextSize="15dp"
+                        android:autoSizeStepGranularity="2sp"
+                        android:autoSizeTextType="uniform"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:justificationMode="inter_word"
+                        android:text="Layunin ng patakarang ito na ipaliwanag kung paano kinokolekta, ginagamit, iniingatan, at ibinabahagi ng MDT System ang personal na impormasyon ng mga gumagamit at mga naire-record na indibidwal."
+                        android:paddingVertical="10dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:text="2. Anong Impormasyon ang Kinokolekta"
+                        android:textStyle="bold"
+                        android:textColor="#064789"
+                        android:paddingVertical="10dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Maaaring mangolekta ng MDT System ang mga sumusunod: pangalan, date of birth, license number, address, contact details, vehicle plate number, larawan ng driver o vehicle (kung naka-upload), at detalye ng violation o case history."
+                        android:justificationMode="inter_word"
+                        android:paddingVertical="10dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:text="3. Paano Ginagamit ang Data"
+                        android:textStyle="bold"
+                        android:textColor="#064789"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ang mga nakolektang impormasyon ay gagamitin para sa:\n(a) pagproseso at pag-iissue ng ticket; (b) record-keeping at
+reporting; \n(c) pagpapatupad ng batas at
+koordinasyon sa ibang ahensya kung
+kinakailangan; at \n(d) analytics para sa
+pagpapabuti ng serbisyo."
+                        android:paddingVertical="10dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:text="4. Data Retention"
+                        android:textStyle="bold"
+                        android:textColor="#064789"
+                        android:paddingVertical="10dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Itatago ang data alinsunod sa mga lokal na batas at regulasyon at sa loob ng kinakailangang panahon para sa operasyon at auditing. Ang hindi na kinakailangang data ay tatanggalin nang ligtas o ia-anonymize."
+                        android:justificationMode="inter_word"
+                        android:paddingVertical="10dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:text="5. Pagbabahagi ng Data"
+                        android:textStyle="bold"
+                        android:textColor="#064789"
+                        android:paddingVertical="10dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="MMaaaring ibahagi ang data sa mga awtorisadong ahensya (hal. traffic enforcement, law enforcement) kung kinakailangan ng batas o para sa pagpapatupad ng mga regulasyon. Hindi ibinebenta ang personal data sa third parties para sa commercial marketing nang walang pahintulot."
+                        android:justificationMode="inter_word"
+                        android:paddingVertical="10dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:text="6. Seguridad"
+                        android:textStyle="bold"
+                        android:textColor="#064789"
+                        android:paddingVertical="10dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="May mga teknikal at organisasyonal na kontrol na ipinatutupad upang protektahan ang data (hal. access control, encryption sa transit o storage kung available). Gayunpaman, walang system na 100% secure; kinakailangan ang pag-iingat ng user sa paghawak ng kanilang account credentials."
+                        android:justificationMode="inter_word"
+                        android:paddingVertical="10dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:text="7. Mga Karapatan ng Data Subject"
+                        android:textStyle="bold"
+                        android:textColor="#064789"
+                        android:paddingVertical="10dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="May karapatan ang mga taong nakatala sa data na humiling ng access, paglilinaw, pagwawasto, o pagtanggal (kung naaangkop). Para sa mga kahilingan, makipag-ugnayan sa data protection officer o administrator ng MDT System."
+                        android:justificationMode="inter_word"
+                        android:paddingVertical="10dp"/>
+                </LinearLayout>
+            </ScrollView>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
