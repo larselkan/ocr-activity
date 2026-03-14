@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EBF2FA"
+    tools:context=".MainActivity">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="412sp"
+        android:layout_height="53sp"
+        android:backgroundTint="#064789"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="3sp"
+            android:text="Mobile Data Terminal"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            />
+
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+        <ImageView
+            android:id="@+id/placeholder"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:src="@drawable/account_circle_24"
+            android:textAlignment="center"
+            tools:layout_editor_absoluteX="0dp"
+            tools:layout_editor_absoluteY="77dp" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1"
+            >
+
+        <TextView
+            android:id="@+id/Greetings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome Officer:"
+            android:textStyle="bold"
+            tools:layout_editor_absoluteX="71dp"
+            tools:layout_editor_absoluteY="77dp" />
+
+        <TextView
+            android:id="@+id/officerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Delos Reyes, Raven Angelo"
+            tools:layout_editor_absoluteX="71dp"
+            tools:layout_editor_absoluteY="96dp" />
+        </LinearLayout>
+    <ImageButton
+        android:id="@+id/burgerMenu"
+        android:layout_width="23sp"
+        android:layout_height="23sp"
+        android:background="@android:color/transparent"
+        app:drawableTint="#064789"
+        tools:layout_editor_absoluteX="359dp"
+        tools:layout_editor_absoluteY="85dp"
+
+        >
+
+    </ImageButton>
+    </LinearLayout>
+    <androidx.cardview.widget.CardView
+
+        android:layout_width="358dp"
+        android:layout_height="336dp"
+        android:layout_marginTop="3mm"
+        android:layout_gravity="center"
+        android:backgroundTint="@color/white"
+        >
+
+        <ImageView
+            android:id="@+id/cameraImage"
+            android:layout_width="match_parent"
+            android:layout_height="322dp"
+            android:layout_marginTop="12dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/baseline_photo_camera_24" />
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/captureImgBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Capture Image"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_color"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:text="Details:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/button_color"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:layout_width="358dp"
+        android:layout_height="280dp"
+        android:layout_marginLeft="25dp"
+        android:id="@+id/resultText"
+        android:text=""
+        android:padding="8dp"
+        android:background="@drawable/border"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        android:layout_marginTop="16dp"
+        android:scrollbars="vertical" />
+    
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/copyTextBtn"
+        android:visibility="invisible"
+        android:text="Copy Text"
+        android:backgroundTint="@color/green"
+        android:layout_marginTop="16dp" />
+
+
+    <!--<TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello World!"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />-->
+
+</androidx.appcompat.widget.LinearLayoutCompat>

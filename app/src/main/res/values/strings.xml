@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Text OCR App</string>
+    <string name="mobile_data_terminal">Mobile Data Terminal</string>
+    <string name="welcome_officer_">Welcome Officer:</string>
+    <string name="delos_reyes__raven_angelo">Delos Reyes, Raven Angelo</string>
+    <string name="type_here___">type here...</string>
+    <string name="home">HOME</string>
+    <string name="search">Search</string>
+</resources>
